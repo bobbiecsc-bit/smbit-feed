@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-29T23:56:00.321312+00:00",
+  "updated": "2026-11-30T18:57:15.097465+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "27f822e6a62f206322aacb0b9c66db30938c1d9cfd033300695719cd0edd678b",
+      "title": "The MSP Advantage: Leading with business outcomes",
+      "url": "https://smartermsp.com/the-msp-advantage-leading-with-business-outcomes/",
+      "summary": "Managed service providers are under increasing pressure to deliver more value to customers while managing growing cybersecurity risks, rising expectations, and expanding technology stacks. Businesses expect their MSP to provide strategic guidance, improve security outcomes, and simplify operations, ",
+      "source": "Smarter MSP",
+      "category": "finance",
+      "date": "2026-09-16T17:07:14+00:00"
+    },
+    {
+      "id": "0e23b61bc647d7f7f1f0a446c2ce09132f63eaa35205a91e978371d4084e34cc",
+      "title": "Cybersecurity Threat Advisory: ScreenConnect file-transfer issue",
+      "url": "https://smartermsp.com/cybersecurity-threat-advisory-screenconnect-file-transfer-issue/",
+      "summary": "ConnectWise has issued a security advisory for an undisclosed file-transfer issue affecting ScreenConnect cloud-hosted and on-premises deployments. The company recommends immediate temporary mitigations while it develops a permanent fix and awaits a CVE assignment. What is the threat? This issue [&#",
+      "source": "Smarter MSP",
+      "category": "infrastructure",
+      "date": "2026-09-14T19:35:01+00:00"
+    },
     {
       "id": "438b3b431878f6252b07a548bcf1507f8d89afbe58981653e69469bb183b99e6",
       "title": "AWS Weekly Roundup: OpenAI GPT-6 Astra on Amazon Bedrock, Amazon Quick desktop GA, Kiro for students, and more (September 14, 2026)",
@@ -436,24 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-21T11:00:43+00:00"
-    },
-    {
-      "id": "94cd2bd4870e2ddf2dd4726f93b0fc5ec50c2e81b38de3669fbfa454a667d685",
-      "title": "Google Pixel Watch 5 vs. Garmin Fenix 8 Pro: Which has more accurate GPS?",
-      "url": "https://www.zdnet.com/article/google-pixel-watch-5-vs-garmin-fenix-8-pro/",
-      "summary": "Google says its new Pixel Watch 5 outperforms the location tracking on the Garmin Fenix 8 Pro. I put them to the test.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-20T21:00:46+00:00"
-    },
-    {
-      "id": "c148279103afdbba2be03edb4032bea3027f7449788828760345849efeedcf32",
-      "title": "After one week wearing the Pixel Watch 5, here's what I want most",
-      "url": "https://www.zdnet.com/article/5-takeaways-after-wearing-the-pixel-watch-5-for-a-week/",
-      "summary": "The Google Pixel Watch 5 is a faster, intelligent smartwatch with some helpful health and wellness features under the hood.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-20T20:01:00+00:00"
     }
   ]
 }

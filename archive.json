@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-29T23:56:00.321312+00:00",
+  "updated": "2026-11-30T18:57:15.097465+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "954e31d3bc9149906c0ebc16aa3893660c9d61d636a039e27b44e516a1d5f957",
+      "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
+      "url": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
+      "summary": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-11-30T17:38:37+00:00"
+    },
+    {
+      "id": "5984694d37032c421a7328f7f2f24f9e8cfa856a1cbfe9f01e880da599d22411",
+      "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
+      "url": "https://thenewstack.io/glm54-vs-sonnet55-coding/",
+      "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-11-30T14:00:00+00:00"
+    },
     {
       "id": "f5e6080aa1804411c3e75ad6259e136af9b1d8c29bfae3a1b187a32a993673e4",
       "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
@@ -2233,24 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-07-24T13:31:17+00:00"
-    },
-    {
-      "id": "0b89333a2c45cf8da73b50c35b27d6578c85c70b5df8b8f8370a801f895626bb",
-      "title": "The hidden MSP opportunity in AI-built applications",
-      "url": "https://smartermsp.com/the-hidden-msp-opportunity-in-ai-built-applications/",
-      "summary": "There’s a lot of chatter these days about a so-called “SaaSpocalypse” that could have significant consequences for IT services providers. As more organizations embrace artificial intelligence (AI), they are deploying more custom applications created with AI-powered coding tools. The rise [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "cloud_saas",
-      "date": "2026-07-23T16:55:35+00:00"
-    },
-    {
-      "id": "861676b8dcfb3f6d04d7b6a0e84cd65e4ea2fb718fa802c1ee92f1e08f24db5d",
-      "title": "Samsung Galaxy Z Flip 8 vs. Z Flip 7: Is the new flip phone worth the upgrade?",
-      "url": "https://www.zdnet.com/article/samsung-galaxy-z-flip-8-vs-z-flip-7-unpacked-2026/",
-      "summary": "Comparing the Samsung Galaxy Z Flip 8 to the Z Flip 7 will largely come down to refinement and value for money.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-23T16:07:00+00:00"
     }
   ]
 }

@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-29T23:56:00.321312+00:00",
+  "updated": "2026-11-30T18:57:15.097465+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "954e31d3bc9149906c0ebc16aa3893660c9d61d636a039e27b44e516a1d5f957",
+      "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
+      "url": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
+      "summary": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-11-30T17:38:37+00:00"
+    },
+    {
+      "id": "5984694d37032c421a7328f7f2f24f9e8cfa856a1cbfe9f01e880da599d22411",
+      "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
+      "url": "https://thenewstack.io/glm54-vs-sonnet55-coding/",
+      "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-11-30T14:00:00+00:00"
+    },
     {
       "id": "f5e6080aa1804411c3e75ad6259e136af9b1d8c29bfae3a1b187a32a993673e4",
       "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
@@ -436,24 +454,6 @@
       "source": "Accounting Today Tech",
       "category": "continuity",
       "date": "2026-10-23T13:00:00+00:00"
-    },
-    {
-      "id": "54d21c5e0efa9ffa1b60313a19814891eeb864cf4149e82e81a45a311d1e7beb",
-      "title": "The latest PowerToys gives your mouse 2 new tricks for free – how to use them",
-      "url": "https://www.zdnet.com/tech/powertoys-102-windows-mouse-control/",
-      "summary": "PowerToys is one of my favorite free Windows utilities. With more than 30 tools, it offers something for everyone from beginners to power users. Here’s what’s new for mousing.",
-      "source": "ZDNet Business",
-      "category": "continuity",
-      "date": "2026-10-22T15:17:56+00:00"
-    },
-    {
-      "id": "8d03bfeb14b04406cb49df9e0b7c352100ee41e85f4a75478382b5c646e7511a",
-      "title": "Why many MSPs aren’t seeing returns from AI",
-      "url": "https://smartermsp.com/why-many-msps-arent-seeing-returns-from-ai/",
-      "summary": "A survey of 153 decision-makers at managed service providers (MSPs) that manage Microsoft 365 and Azure cloud services found that 32 percent use AI internally. However, only 12 percent reported measurable productivity gains. The survey, conducted by market research firm [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "cloud_saas",
-      "date": "2026-10-22T14:55:49+00:00"
     }
   ]
 }

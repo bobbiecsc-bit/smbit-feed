@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-29T23:56:00.321312+00:00",
+  "updated": "2026-11-30T18:57:15.097465+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "54d21c5e0efa9ffa1b60313a19814891eeb864cf4149e82e81a45a311d1e7beb",
+      "title": "The latest PowerToys gives your mouse 2 new tricks for free – how to use them",
+      "url": "https://www.zdnet.com/tech/powertoys-102-windows-mouse-control/",
+      "summary": "PowerToys is one of my favorite free Windows utilities. With more than 30 tools, it offers something for everyone from beginners to power users. Here’s what’s new for mousing.",
+      "source": "ZDNet Business",
+      "category": "continuity",
+      "date": "2026-10-22T15:17:56+00:00"
+    },
+    {
+      "id": "8d03bfeb14b04406cb49df9e0b7c352100ee41e85f4a75478382b5c646e7511a",
+      "title": "Why many MSPs aren’t seeing returns from AI",
+      "url": "https://smartermsp.com/why-many-msps-arent-seeing-returns-from-ai/",
+      "summary": "A survey of 153 decision-makers at managed service providers (MSPs) that manage Microsoft 365 and Azure cloud services found that 32 percent use AI internally. However, only 12 percent reported measurable productivity gains. The survey, conducted by market research firm [&#8230;]",
+      "source": "Smarter MSP",
+      "category": "cloud_saas",
+      "date": "2026-10-22T14:55:49+00:00"
+    },
     {
       "id": "ceb14f164057b511fa41a258de0538bb2ebc7fe0fa30387a4211c3648f903798",
       "title": "DeepSeek V4.1-Flash-1017 vs. Claude Haiku 5.5: More accurate at a fraction of the price",
@@ -436,24 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-09-17T13:00:19+00:00"
-    },
-    {
-      "id": "27f822e6a62f206322aacb0b9c66db30938c1d9cfd033300695719cd0edd678b",
-      "title": "The MSP Advantage: Leading with business outcomes",
-      "url": "https://smartermsp.com/the-msp-advantage-leading-with-business-outcomes/",
-      "summary": "Managed service providers are under increasing pressure to deliver more value to customers while managing growing cybersecurity risks, rising expectations, and expanding technology stacks. Businesses expect their MSP to provide strategic guidance, improve security outcomes, and simplify operations, ",
-      "source": "Smarter MSP",
-      "category": "finance",
-      "date": "2026-09-16T17:07:14+00:00"
-    },
-    {
-      "id": "0e23b61bc647d7f7f1f0a446c2ce09132f63eaa35205a91e978371d4084e34cc",
-      "title": "Cybersecurity Threat Advisory: ScreenConnect file-transfer issue",
-      "url": "https://smartermsp.com/cybersecurity-threat-advisory-screenconnect-file-transfer-issue/",
-      "summary": "ConnectWise has issued a security advisory for an undisclosed file-transfer issue affecting ScreenConnect cloud-hosted and on-premises deployments. The company recommends immediate temporary mitigations while it develops a permanent fix and awaits a CVE assignment. What is the threat? This issue [&#",
-      "source": "Smarter MSP",
-      "category": "infrastructure",
-      "date": "2026-09-14T19:35:01+00:00"
     }
   ]
 }
