@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-30T18:57:15.097465+00:00",
+  "updated": "2026-12-02T01:59:21.782644+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c0928b27066f49df807ad44b23b2a3a2b330e830e86a812e118ce7073ce43808",
+      "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
+      "url": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
+      "summary": "These two watches displaced Garmin in this year’s report.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-01T18:41:56+00:00"
+    },
+    {
+      "id": "ef2dae4379105f3a6c13b01d29998eadb0e3fef0a52010b1e3b24ef391954215",
+      "title": "Google overtook Anthropic in OpenRouter spend — for just one day",
+      "url": "https://thenewstack.io/google-overtakes-anthropic-openrouter/",
+      "summary": "Google overtook Anthropic in daily spending on OpenRouter on Sunday for the first time in 2026, following a series of The post Google overtook Anthropic in OpenRouter spend — for just one day appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "continuity",
+      "date": "2026-11-30T19:54:24+00:00"
+    },
     {
       "id": "954e31d3bc9149906c0ebc16aa3893660c9d61d636a039e27b44e516a1d5f957",
       "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
@@ -436,24 +454,6 @@
       "source": "The New Stack",
       "category": "finance",
       "date": "2026-10-24T12:00:00+00:00"
-    },
-    {
-      "id": "04926bf776e97a1cdd3ab2b4e75945ba112a3c58e5bda073f854a3e03af8d539",
-      "title": "Tech Time Warp: The long goodbye to Windows XP",
-      "url": "https://smartermsp.com/tech-time-warp-the-long-goodbye-to-windows-xp/",
-      "summary": "Windows XP turns 25 this Oct. 25 — a fitting moment to remember that even beloved software eventually reaches its “end of life.” This week’s AI-driven discovery of a PHP vulnerability reinforces the lesson: Keep software updated, apply patches, and [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "cloud_saas",
-      "date": "2026-10-23T16:28:38+00:00"
-    },
-    {
-      "id": "f4947f73639550d0155ad0d4e3217ad881194b211805cb3e7bdb1cbcbd680a4e",
-      "title": "Is CPE serving its purpose?",
-      "url": "https://www.accountingtoday.com/opinion/from-continuing-education-to-continuously-educated-is-cpe-serving-its-purpose",
-      "summary": "With sufficient supervision and guardrails, AI could become an outstandingly adaptive, cost-effective, real-time updated solution to address CPE training woes.",
-      "source": "Accounting Today Tech",
-      "category": "continuity",
-      "date": "2026-10-23T13:00:00+00:00"
     }
   ]
 }
