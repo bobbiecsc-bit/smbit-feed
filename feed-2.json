@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-02T01:59:21.782644+00:00",
+  "updated": "2026-12-03T06:55:27.361259+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "436bf0a5cd35dde83c4becec0c79076fc3d25e31d535f61561741ba9c6fdc3a7",
+      "title": "MiniMax M3.1 Flash vs. MiniMax M3: One is cheaper, but not faster or better",
+      "url": "https://thenewstack.io/minimax-flash-agent-tests/",
+      "summary": "MiniMax released M3.1 Flash on October 19, 2026, and says it cuts the overall cost of agentic tasks by 70% The post MiniMax M3.1 Flash vs. MiniMax M3: One is cheaper, but not faster or better appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-10-26T13:30:00+00:00"
+    },
+    {
+      "id": "fdf0260de90a90fe186c9f8cffbc104093c15c4d0804e5fa86c12888ed6dd808",
+      "title": "Before you expand your GPU pool, measure the outcome",
+      "url": "https://thenewstack.io/optimize-kubernetes-gpu-pools/",
+      "summary": "For teams running AI workloads on Kubernetes, a fully allocated GPU pool and a growing batch-job queue might make expanding The post Before you expand your GPU pool, measure the outcome appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-10-24T12:00:00+00:00"
+    },
     {
       "id": "04926bf776e97a1cdd3ab2b4e75945ba112a3c58e5bda073f854a3e03af8d539",
       "title": "Tech Time Warp: The long goodbye to Windows XP",
@@ -436,24 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-09-21T20:04:18+00:00"
-    },
-    {
-      "id": "c08055bbf312bb9e53ab4677a4dc4092e851d8c2d31727b49c25a1bfaa1cdfa7",
-      "title": "AWS open-sources an AI agent it says is 45% cheaper than Claude Code and Codex",
-      "url": "https://thenewstack.io/aws-strands-harness-agent/",
-      "summary": "Amazon Web Services (AWS) is lifting the lid on a new open source, general-purpose AI agent, designed to give developers The post AWS open-sources an AI agent it says is 45% cheaper than Claude Code and Codex appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "continuity",
-      "date": "2026-09-21T18:30:16+00:00"
-    },
-    {
-      "id": "d4efdc247bb2701651ef92c5d81870b6185323e5eabaeadcfd55fecb058d27ce",
-      "title": "AWS Weekly Roundup: AWS Builder Center mobile apps, Amazon Connect Talent GA, Amazon Corretto 27, and more (September 21, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-builder-center-mobile-apps-amazon-connect-talent-ga-amazon-corretto-27-and-more-september-14-2026/",
-      "summary": "Living in the Netherlands, I spend a fair amount of time on trains, and that is usually where I catch up on what the builder community is writing. Until now, that meant opening a laptop or squinting at a browser tab on my phone. This week I found myself scrolling through trending articles and checki",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-09-21T16:11:24+00:00"
     }
   ]
 }

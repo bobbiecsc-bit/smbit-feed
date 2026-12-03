@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-02T01:59:21.782644+00:00",
+  "updated": "2026-12-03T06:55:27.361259+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "1883c09f8e76d1531030799ea2b4422d0e792a8ccbc0789a86c2bd25db6876a6",
+      "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
+      "url": "https://thenewstack.io/claude-aws-on-prem/",
+      "summary": "At AWS re:Invent on Wednesday, AWS and Anthropic announced that enterprises and governments can now run Anthropic&#8217;s Claude models inside The post Anthropic&#8217;s Claude goes on-prem for the first time, locked in an AWS cage appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "infrastructure",
+      "date": "2026-12-02T14:00:00+00:00"
+    },
+    {
+      "id": "708878ef192694503dc132e52e82cf3ba9d200b41243f0d9adaf6a36c0eda7cb",
+      "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
+      "url": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
+      "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – for free.",
+      "source": "ZDNet Business",
+      "category": "cloud_saas",
+      "date": "2026-12-02T11:00:00+00:00"
+    },
     {
       "id": "c0928b27066f49df807ad44b23b2a3a2b330e830e86a812e118ce7073ce43808",
       "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
@@ -436,24 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-10-26T14:30:00+00:00"
-    },
-    {
-      "id": "436bf0a5cd35dde83c4becec0c79076fc3d25e31d535f61561741ba9c6fdc3a7",
-      "title": "MiniMax M3.1 Flash vs. MiniMax M3: One is cheaper, but not faster or better",
-      "url": "https://thenewstack.io/minimax-flash-agent-tests/",
-      "summary": "MiniMax released M3.1 Flash on October 19, 2026, and says it cuts the overall cost of agentic tasks by 70% The post MiniMax M3.1 Flash vs. MiniMax M3: One is cheaper, but not faster or better appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-10-26T13:30:00+00:00"
-    },
-    {
-      "id": "fdf0260de90a90fe186c9f8cffbc104093c15c4d0804e5fa86c12888ed6dd808",
-      "title": "Before you expand your GPU pool, measure the outcome",
-      "url": "https://thenewstack.io/optimize-kubernetes-gpu-pools/",
-      "summary": "For teams running AI workloads on Kubernetes, a fully allocated GPU pool and a growing batch-job queue might make expanding The post Before you expand your GPU pool, measure the outcome appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "finance",
-      "date": "2026-10-24T12:00:00+00:00"
     }
   ]
 }
