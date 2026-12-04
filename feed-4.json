@@ -1,10 +1,55 @@
 {
-  "updated": "2026-12-03T06:55:27.361259+00:00",
+  "updated": "2026-12-04T09:34:40.200263+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "0e3c795a36fa6d9e4c7ad641fb2de5a6d5847b5ce934544b477418bb34618173",
+      "title": "I tried Meta's new free vibe coding app to make my own games, and it was surprisingly fun",
+      "url": "https://www.zdnet.com/article/i-tried-metas-vibe-coding-app-to-make-own-games/",
+      "summary": "You can now code your own mini games and 'gizmos' with no experience. Creating is just half the fun.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-24T17:17:23+00:00"
+    },
+    {
+      "id": "a9c130abb19aced19cedd58e4064334e883889c11a1e52b955e1c58bf5e8de2e",
+      "title": "AWS Weekly Roundup: Student Rewards on AWS Builder Center, Local Zone in Las Vegas, and more (August 24, 2026)",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-student-rewards-on-aws-builder-center-local-zone-in-las-vegas-and-more-august-24-2026/",
+      "summary": "During my time at AWS, I have always looked for opportunities to work with students. I have delivered over 50 talks at universities across the region, and watching the potential in the room is always a strong motivator. It reminds me of why I do this work, and that the students I meet today may […]",
+      "source": "AWS News Blog",
+      "category": "product_review",
+      "date": "2026-08-24T16:20:15+00:00"
+    },
+    {
+      "id": "f826a5662484a18bf7d9750a117b2d126dd529c85f1ca755e2fb36862682db84",
+      "title": "After years with an Apple Watch, a Pebble Time 2 'downgrade' was exactly what I needed",
+      "url": "https://www.zdnet.com/article/pebble-time-2-review-downgrade-from-apple-watch/",
+      "summary": "The Pebble Time 2 is a no-frills smartwatch that helps you disconnect from the digital world.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-24T14:51:00+00:00"
+    },
+    {
+      "id": "a5d53cda4b973994fb9408949befe7d270b79edbf186b2ea91f31ef673a85bb0",
+      "title": "How to use ChatGPT Work - and my top 10 tips for getting started with agentic AI",
+      "url": "https://www.zdnet.com/article/how-to-use-chatgpt-work-and-my-top-tips/",
+      "summary": "Curious about ChatGPT Work? Here's how the agentic AI handles research, files, and multistep projects, plus its risks and limits.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-24T11:59:05+00:00"
+    },
+    {
+      "id": "62ff8862e2f6bb9ac6bd483be824980b7bd4902f74ce8261cf99e3c45ce8ee7a",
+      "title": "Pixel Watch 4 vs. Pixel Watch 5: Is Google's new model worth it? It comes down to this",
+      "url": "https://www.zdnet.com/article/pixel-watch-4-vs-pixel-watch-5/",
+      "summary": "Google's latest smartwatch costs the same as the previous generation for now, but the upgrade could be worth it for a certain user.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-22T11:45:34+00:00"
+    },
     {
       "id": "8f629c9a63ebd7dfe9533134937fdc6e496e69fcee50c047a31babfe87b7b82e",
       "title": "I tried the free Wispr Flow voice dictation tool everyone's talking about - and I'm hooked",
@@ -409,51 +454,6 @@
       "source": "AWS News Blog",
       "category": "product_review",
       "date": "2026-08-10T15:45:03+00:00"
-    },
-    {
-      "id": "735205dc405ab29a1d4306c8fddd880e28101a06cedfa686efdf791255b6fbf1",
-      "title": "Meta Muse Code vs. Fable 5: Meta Muse is cheaper, but at what cost?",
-      "url": "https://thenewstack.io/meta-muse-claude-code/",
-      "summary": "Meta released Muse Code on August 5, its first AI coding agent, built on the new Muse Spark 1.2 model. The post Meta Muse Code vs. Fable 5: Meta Muse is cheaper, but at what cost? appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-08-10T15:00:00+00:00"
-    },
-    {
-      "id": "81106a5b637b5bd7442ee75f5263874bfd7b0668cd66aa147e599218e8b82dd5",
-      "title": "I tried a solar-powered AirTag alternative that lasts 2 years - and looks like my Apple Watch",
-      "url": "https://www.zdnet.com/article/ugreen-finder-pro-solar-powered-finder-tag-review/",
-      "summary": "This finder tag has excellent range, and it's built for the outdoors.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-10T14:25:56+00:00"
-    },
-    {
-      "id": "49748547e5cae2e7d0e507ed99d66a6b07848b7b8983ce4ac811d059a7b64cf1",
-      "title": "V4-Flash vs. V4-Pro: DeepSeek promised better and cheaper. It’s true, but not how I expected.",
-      "url": "https://thenewstack.io/deepseek-flash-pro-benchmark/",
-      "summary": "DeepSeek, the Chinese AI lab that’s been undercutting OpenAI and Anthropic on price since it arrived, recently refreshed V4-Flash, moving The post V4-Flash vs. V4-Pro: DeepSeek promised better and cheaper. It&#8217;s true, but not how I expected. appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-08-10T12:00:00+00:00"
-    },
-    {
-      "id": "71f4a186ea9cd29a2c22a1e402bd5fdae50e727d683d0e6f06a18ea456adf22b",
-      "title": "Tech Time Warp: How a goodbye party launched DEF CON",
-      "url": "https://smartermsp.com/tech-time-warp-how-a-goodbye-party-launched-def-con/",
-      "summary": "The 34th DEF CON conference takes place Aug. 6–9 in Las Vegas. It&#8217;s no surprise that one of the hacker community&#8217;s most influential events has such a memorable origin story. Whether you&#8217;ve attended DEF CON or its more corporate cousin, [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "continuity",
-      "date": "2026-08-07T17:16:55+00:00"
-    },
-    {
-      "id": "11bbb5ce9925fdc421863c4ef74ce794d16ac319c816ccd0eba7412c6258a7d9",
-      "title": "Samsung Galaxy Watch 9 review: Health data overload, but built for the future",
-      "url": "https://www.zdnet.com/article/samsung-galaxy-watch-9-review/",
-      "summary": "Samsung's latest smartwatch introduces new metrics, a longer-lasting battery, and hints at the future of wearables.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-07T17:10:00+00:00"
     }
   ]
 }

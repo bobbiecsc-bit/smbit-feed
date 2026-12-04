@@ -1,10 +1,55 @@
 {
-  "updated": "2026-12-03T06:55:27.361259+00:00",
+  "updated": "2026-12-04T09:34:40.200263+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "3e7d83db79a87c62df165b6d2d776715f3a5873aa153fb9216d5ca88d25e68aa",
+      "title": "OpenAI tested six AI models for safety — every one performed better in production",
+      "url": "https://thenewstack.io/openai-safety-eval-awareness/",
+      "summary": "AI models recognized or suspected they were being tested in up to 83.7% of runs in a recent OpenAI safety The post OpenAI tested six AI models for safety — every one performed better in production appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-03T22:13:40+00:00"
+    },
+    {
+      "id": "3f8065278bc2a6229d3a0db07c41028d700305a72ceaa954a2b827148cd8399b",
+      "title": "Cybersecurity Threat Advisory: Entra ID SMS sign-in bypasses MFA",
+      "url": "https://smartermsp.com/cybersecurity-threat-advisory-entra-id-sms-sign-in-bypasses-mfa/",
+      "summary": "Microsoft 365 accounts may be open to attackers even with MFA enforced. Barracuda Managed XDR recently investigated an intrusion where an attacker used a forgotten Microsoft Entra ID setting to sign in with nothing but a phone number and an [&#8230;]",
+      "source": "Smarter MSP",
+      "category": "cloud_saas",
+      "date": "2026-12-03T19:41:03+00:00"
+    },
+    {
+      "id": "5f71ea602ee135facc60754a59e64ed58c4dc960696e7477218f1a6996e6d59c",
+      "title": "AI drives new cybersecurity investments for MSPs",
+      "url": "https://smartermsp.com/ai-drives-new-cybersecurity-investments-for-msps/",
+      "summary": "Research published by the Global Technology Industry Association (GTIA) finds that more than three-quarters (76 percent) of managed service providers (MSPs) plan to add cybersecurity offerings within six months. However, while 93 percent of MSPs tracked by GTIA offer cybersecurity [&#8230;]",
+      "source": "Smarter MSP",
+      "category": "cloud_saas",
+      "date": "2026-12-03T17:07:34+00:00"
+    },
+    {
+      "id": "61ef6aaa31e0814499701f2ab51b98eb70a8498a8f23e388bcc930214334b3c5",
+      "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
+      "url": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
+      "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-03T14:59:42+00:00"
+    },
+    {
+      "id": "267545644b3c0f6144adf356638e458f9255058af057f56ce91889640b282209",
+      "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
+      "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5/",
+      "summary": "AWS launched Ergo on Tuesday at its annual re:Invent conference. An AI model that AWS is pitching for coding work, The post Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-03T14:00:00+00:00"
+    },
     {
       "id": "1883c09f8e76d1531030799ea2b4422d0e792a8ccbc0789a86c2bd25db6876a6",
       "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
@@ -409,51 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-10-30T14:59:35+00:00"
-    },
-    {
-      "id": "f576c5f156d565955ce35725be0429bbf89c3f351c73327e8104dc1fc6563086",
-      "title": "Your headphones have hidden LE Audio features you’ll want to know about",
-      "url": "https://www.zdnet.com/tech/bluetooth-headphones-hidden-le-audio-features-jbl-sony-bose/",
-      "summary": "Your JBL, Sony, or Bose Bluetooth headphones got a top-to-bottom wireless makeover — not just Auracast.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-10-29T17:45:05+00:00"
-    },
-    {
-      "id": "831640c5e1e6853fb7062e1e46a66aa436829fb80aefeb9df163f842a194f669",
-      "title": "Collective raises $100M in new funding for AI finops system",
-      "url": "https://www.accountingtoday.com/news/collective-raises-100-million-in-new-funding-for-ai-finops-system",
-      "summary": "Collective raised $100 million in funding, including a $40 million Series B led by General Catalyst, QED, and Gradient Ventures, along with Intuit Ventures, FT Partners, and SemperVirens, plus $60 million from General Catalyst's Customer Value Fund.",
-      "source": "Accounting Today Tech",
-      "category": "finance",
-      "date": "2026-10-29T15:21:55+00:00"
-    },
-    {
-      "id": "3323ef606845f0df5a03211327751219c9e304fcfd85bad164856a7715544cdd",
-      "title": "I tried Windows 11’s customizable right-click menu – and it’s a much-needed change",
-      "url": "https://www.zdnet.com/tech/windows-11-customizable-right-click-menu/",
-      "summary": "The latest Windows Insider build lets you add, remove, and manage commands in the right-click menu so it’s less crowded and confusing.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-10-27T12:17:55+00:00"
-    },
-    {
-      "id": "f9c579d144253248dabc7f547d3887a3bef946c0559345d5895c939edfa4fde5",
-      "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/",
-      "summary": "A few weeks ago I presented to a small group of commercial and technology leaders from Brazilian agribusiness at the AWS office in São Paulo. My talk ran through where generative AI fits across the different stages of an agribusiness operation, and the point I kept returning to is that the markets w",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-10-26T15:02:24+00:00"
-    },
-    {
-      "id": "519561fdffdde0a5faf859035e025090b83c4d16c0174a480ee4f2ef0ea7e72f",
-      "title": "Mandatory vs. optional platforms: Mandates deliver twice as often, and teams are dropping them anyway",
-      "url": "https://thenewstack.io/mandatory-vs-optional-platforms/",
-      "summary": "Platform teams that mandated their internal platform were more than twice as likely to say it delivered most or all The post Mandatory vs. optional platforms: Mandates deliver twice as often, and teams are dropping them anyway appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-10-26T14:30:00+00:00"
     }
   ]
 }
