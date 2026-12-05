@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-05T15:28:22.006952+00:00",
+  "updated": "2026-12-05T23:57:20.364396+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "2785e7b02249236432312af8cad21a7e6981a6c18e872cb6371f474b10e99350",
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-05T17:30:00+00:00"
+    },
+    {
+      "id": "848b49d7bc8edc522e4281d7b1a1c6fdc9c0462f367ffb14ee471b4f187596a5",
+      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+      "url": "https://thenewstack.io/ai-agent-trust-gap/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-05T17:00:00+00:00"
+    },
     {
       "id": "3e7d83db79a87c62df165b6d2d776715f3a5873aa153fb9216d5ca88d25e68aa",
       "title": "OpenAI tested six AI models for safety — every one performed better in production",
@@ -436,24 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-10-31T14:00:00+00:00"
-    },
-    {
-      "id": "b0d9b518e1b4ff65758e8a958bafb885b17156819ae98846b716f5d0fdf46267",
-      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-      "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-      "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
-      "source": "Ars Technica",
-      "category": "product_review",
-      "date": "2026-10-30T21:09:54+00:00"
-    },
-    {
-      "id": "0d74b6b1ddbff1aa25593ba863d6693faa397496e1d1fdaa8fa1890c0127dae5",
-      "title": "GPT-6.1 Terra vs. GPT-6 Astra: One sacrifices accuracy for lower cost and higher speed at high effort",
-      "url": "https://thenewstack.io/gpt-6-1-terra-vs-gpt-6-astra/",
-      "summary": "OpenAI released GPT-6.1 Terra on October 26, marketing it as a cheap, fast model for high-volume everyday work, priced at The post GPT-6.1 Terra vs. GPT-6 Astra: One sacrifices accuracy for lower cost and higher speed at high effort appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-10-30T14:59:35+00:00"
     }
   ]
 }

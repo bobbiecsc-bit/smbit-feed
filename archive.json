@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-05T15:28:22.006952+00:00",
+  "updated": "2026-12-05T23:57:20.364396+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "2785e7b02249236432312af8cad21a7e6981a6c18e872cb6371f474b10e99350",
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-05T17:30:00+00:00"
+    },
+    {
+      "id": "848b49d7bc8edc522e4281d7b1a1c6fdc9c0462f367ffb14ee471b4f187596a5",
+      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+      "url": "https://thenewstack.io/ai-agent-trust-gap/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-05T17:00:00+00:00"
+    },
     {
       "id": "3e7d83db79a87c62df165b6d2d776715f3a5873aa153fb9216d5ca88d25e68aa",
       "title": "OpenAI tested six AI models for safety — every one performed better in production",
@@ -2233,24 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-07-28T08:30:42+00:00"
-    },
-    {
-      "id": "ba672506035312ba456c279b1c48bed52d26ce3ffe73757116ed888b77dae881",
-      "title": "I tested a new Debian Linux loaded with local AI - see if it's right for you",
-      "url": "https://www.zdnet.com/article/shadowfetch-debian-linux-with-local-ai/",
-      "summary": "Meet Shadowfetch: If AI is your jam and Linux is your OS, here's the best way to give this new Debian-based distribution a try.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-27T16:53:13+00:00"
-    },
-    {
-      "id": "bdd5dd7389f570126fe88c665f863fba897c014131ec3433531cdbffa5e21132",
-      "title": "Costco will take your old tech and gift you a gift card - here's what to know",
-      "url": "https://www.zdnet.com/article/costco-trade-in-offer-old-tech/",
-      "summary": "Got old gadgets lying around? Trade them in for gift cards at Costco - no membership required.",
-      "source": "ZDNet Business",
-      "category": "finance",
-      "date": "2026-07-27T16:01:10+00:00"
     }
   ]
 }
