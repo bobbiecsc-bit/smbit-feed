@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-07T19:00:44.039020+00:00",
+  "updated": "2026-12-08T18:03:09.013084+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "cce88c27a06b84e9ff0f8abdd415c31eeb878b0949508803f1b82a0298f44ebf",
+      "title": "Your Fitbit Edge just got 4 new features – how to grab the update",
+      "url": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/",
+      "summary": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-08T16:49:34+00:00"
+    },
     {
       "id": "2785e7b02249236432312af8cad21a7e6981a6c18e872cb6371f474b10e99350",
       "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-07-28T14:00:00+00:00"
-    },
-    {
-      "id": "777fd107c2d9c88e0559b6e3d6c93f656901c44288a246dfbe7022d3eeb03aa7",
-      "title": "I wore the two best Amazfit smartwatches for a month - Is the flagship worth $230 more?",
-      "url": "https://www.zdnet.com/article/amazfit-cheetah-2-ultra-vs-amazfit-balance-3/",
-      "summary": "Is the Amazfit Cheetah 2 Ultra worth the extra cost versus the Amazfit Balance 3? Here's what I found after living with both for a month.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-28T08:30:42+00:00"
     }
   ]
 }

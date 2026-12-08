@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-07T19:00:44.039020+00:00",
+  "updated": "2026-12-08T18:03:09.013084+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "cce88c27a06b84e9ff0f8abdd415c31eeb878b0949508803f1b82a0298f44ebf",
+      "title": "Your Fitbit Edge just got 4 new features – how to grab the update",
+      "url": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/",
+      "summary": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-08T16:49:34+00:00"
+    },
     {
       "id": "2785e7b02249236432312af8cad21a7e6981a6c18e872cb6371f474b10e99350",
       "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
@@ -445,15 +454,6 @@
       "source": "The New Stack",
       "category": "continuity",
       "date": "2026-10-31T16:13:35+00:00"
-    },
-    {
-      "id": "410ecc62e2468f907fd3d0854c62751e83d48ff8e8b096ee4d0f8e5d5dd0e72a",
-      "title": "GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max effort",
-      "url": "https://thenewstack.io/gpt-6-1-terra-vs-claude-opus-5-5/",
-      "summary": "OpenAI launched GPT-6.1 Terra on October 26, and included two direct comparisons with Opus 5.5 in its marketing materials. It The post GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max effort appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-10-31T14:00:00+00:00"
     }
   ]
 }
