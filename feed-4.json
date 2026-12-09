@@ -1,10 +1,37 @@
 {
-  "updated": "2026-12-08T18:03:09.013084+00:00",
+  "updated": "2026-12-09T20:33:05.919348+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "f2a1bb7e1fa5cde8fb969ce93b2349b02f6b4f702d4d381505af0ca82fa718fd",
+      "title": "The best reading tablets of 2026: Expert tested",
+      "url": "https://www.zdnet.com/article/best-reading-tablet/",
+      "summary": "We rounded up the best reading tablets of the year that you can take with you anywhere.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-26T11:00:46+00:00"
+    },
+    {
+      "id": "8c76a49318b2650e77ff14ea36fa16689ec632499aee5b1e990387b147a30f13",
+      "title": "Universal adapter vs. travel charger: Confused? Here's the device you need most",
+      "url": "https://www.zdnet.com/article/universal-travel-adapter-vs-travel-ready-charger-whats-the-difference/",
+      "summary": "These are two different products, but consumers end up confused because of misinformation and poor marketing copy.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-25T22:45:00+00:00"
+    },
+    {
+      "id": "675e21d3f9d326204d83070328edacc92ed12fdb44dd1c2d8e81939a9134a26f",
+      "title": "Garmin's new Fenix 9 Pro smartwatch is twice as bright as the previous gen - here's how they compare",
+      "url": "https://www.zdnet.com/article/garmin-fenix-9-vs-garmin-fenix-8/",
+      "summary": "Garmin's new flagship Fenix 9 epitomizes the premium rugged smartwatch - but how much of an upgrade is it from the Fenix 8?",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-25T20:05:00+00:00"
+    },
     {
       "id": "1c2098524a32cb7947ff49a136bfc79ddf02ca2ad42131f836675d97c46d0552",
       "title": "Happy 20th Birthday, Amazon EC2",
@@ -427,33 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-12T14:01:00+00:00"
-    },
-    {
-      "id": "773707c29bb3d5992ae8f017a9b2d3cf6d34fcee052f7f8ce2c61e9e01226194",
-      "title": "Google Pixel 11 vs Samsung Galaxy Z Fold 8: I compared the latest flagships - here's my take",
-      "url": "https://www.zdnet.com/article/google-pixel-11-vs-samsung-galaxy-z-fold-8/",
-      "summary": "The Pixel 11 and the Galaxy Z Fold 8 offer very different user experiences. Which is for you? Here's how they compare.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-12T14:00:00+00:00"
-    },
-    {
-      "id": "0cf4faf9e2e344b5f3d80285f62e8213dd9a42ba72b52da153b5ea11bfa41e6f",
-      "title": "I tried Opera's new vertical tabs - and it might be the best implementation yet",
-      "url": "https://www.zdnet.com/article/i-tried-operas-new-vertical-tabs/",
-      "summary": "If the lack of vertical tabs has kept you from adopting the Opera browser, you might want to take another look.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-11T13:09:23+00:00"
-    },
-    {
-      "id": "97c5d14061765e576eb84c680d680103bffbe0614dd2c294ed31cdeba04cd611",
-      "title": "Best robot mowers of 2026: Expert tested",
-      "url": "https://www.zdnet.com/article/best-robot-mower/",
-      "summary": "I went hands-on with the best robot mowers that can cut your lawn regularly, so you can kick back and relax this summer.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-11T10:00:57+00:00"
     }
   ]
 }

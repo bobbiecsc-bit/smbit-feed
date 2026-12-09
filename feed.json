@@ -1,10 +1,37 @@
 {
-  "updated": "2026-12-08T18:03:09.013084+00:00",
+  "updated": "2026-12-09T20:33:05.919348+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "baf57639b7c7af834dfa8b1ca8bbf653243d53006da5be88c355331a5494cfd8",
+      "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
+      "url": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
+      "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-09T17:00:00+00:00"
+    },
+    {
+      "id": "c07f182890e09b21219f8d26c6249f747053c78be22f44aeb73af1f239a51faf",
+      "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+      "url": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+      "summary": "JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI The post Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in. appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-09T16:58:32+00:00"
+    },
+    {
+      "id": "b3b18e2ffbf97562006cbb823314d9700642af369f21b0cc3ad6460f0b5742cd",
+      "title": "ServiceNow launches an open protocol for sharing AI agent lessons",
+      "url": "https://thenewstack.io/servicenow-craft-sharing-protocol/",
+      "summary": "With the advent of agents, people are increasingly creating skills and using agent memory to teach their agents how they The post ServiceNow launches an open protocol for sharing AI agent lessons appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-09T14:00:00+00:00"
+    },
     {
       "id": "cce88c27a06b84e9ff0f8abdd415c31eeb878b0949508803f1b82a0298f44ebf",
       "title": "Your Fitbit Edge just got 4 new features – how to grab the update",
@@ -427,33 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-11-02T16:52:54+00:00"
-    },
-    {
-      "id": "b55f6603f123c3fb47fe94dc8a87e3f0dc8d96e6c4a981fa5498ed9f964beb38",
-      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
-      "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became callable without a rewrite. ",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-11-02T16:45:48+00:00"
-    },
-    {
-      "id": "274af4cc08b97cbfdd67c8511c6ed597f7b25789514db5c28d770f42ef6e5ffe",
-      "title": "Tokenomics: Firms see surging AI costs",
-      "url": "https://www.accountingtoday.com/news/tokenomics-firms-see-surging-ai-costs-compared-to-last-year",
-      "summary": "AI spending at accounting firms has risen dramatically compared to last year, as providers move from subscription-based to consumption-based pricing.",
-      "source": "Accounting Today Tech",
-      "category": "product_review",
-      "date": "2026-11-02T14:00:00+00:00"
-    },
-    {
-      "id": "b0fadd8e76cc279b625a6bcb234c2f7a7c0ea2a01b15cd7de24bdb2fa82cc8d9",
-      "title": "The context problem: How Docusign built agents that understand the business behind contracts",
-      "url": "https://thenewstack.io/docusign-contract-ai-agents/",
-      "summary": "Ask a general-purpose language model to summarize a contract, and it will probably do a reasonable job. Ask it to The post The context problem: How Docusign built agents that understand the business behind contracts appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "continuity",
-      "date": "2026-10-31T16:13:35+00:00"
     }
   ]
 }
