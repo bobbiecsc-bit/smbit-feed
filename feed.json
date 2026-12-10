@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-09T20:33:05.919348+00:00",
+  "updated": "2026-12-10T22:21:28.894171+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "5c06e483e7ecba01a4e14f238c80d761725672e211fa02509c65fa70ee7be9f4",
+      "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+      "url": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/",
+      "summary": "In the middle of the night two years ago, TensorWave DevOps and Infrastructure manager Josh O&#8217;Brien was trying to figure The post The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-10T18:49:37+00:00"
+    },
+    {
+      "id": "56c66f1bb3f422988a0dd6e9139e808421faa0f6a6a71b139f2557dba57b0f59",
+      "title": "Grafana’s new AI model is built to catch agents that quietly fail",
+      "url": "https://thenewstack.io/grafana-observability-ai-models/",
+      "summary": "Small, dedicated AI models can be cheaper to run than general-purpose frontier models, especially when a company needs a model The post Grafana&#8217;s new AI model is built to catch agents that quietly fail appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "continuity",
+      "date": "2026-12-10T17:23:00+00:00"
+    },
+    {
+      "id": "0858425a540d9461e821938f8474c75d03894ea5f26bcbce1ef024feae199526",
+      "title": "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
+      "url": "https://thenewstack.io/ai-rewriting-open-source/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us. appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "id": "953ae5c770234fa3785b87d6c6025b5617a7bd997b812c5d4511192c71b1f8ad",
+      "title": "Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill",
+      "url": "https://thenewstack.io/qwen4-qwen38-coding-comparison/",
+      "summary": "Alibaba released Qwen4-35B-A3B last week, announced Qwen3.8 in July, and released Qwen3.8-27B in August. Now the company says Qwen4-35B-A3B performs The post Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-10T15:30:00+00:00"
+    },
     {
       "id": "baf57639b7c7af834dfa8b1ca8bbf653243d53006da5be88c355331a5494cfd8",
       "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
@@ -418,42 +454,6 @@
       "source": "Accounting Today Tech",
       "category": "product_review",
       "date": "2026-11-03T19:26:54+00:00"
-    },
-    {
-      "id": "673e37a1cc4f5542c602c27892d0656ccd1f03dda8184a16713d4c44284fa2bb",
-      "title": "I tried Sonos’ latest app features – these 2 small upgrades fix big annoyances",
-      "url": "https://www.zdnet.com/home-and-office/sonos-app-update-hands-on-11-3-2026/",
-      "summary": "New Sonos software and firmware updates are rolling out. Here’s what you can expect.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-11-03T17:26:01+00:00"
-    },
-    {
-      "id": "9c9dbbf444fd49382a47d7bce685571d29aaee12e369a549481dfc5bd8d1c449",
-      "title": "I tested the RedMagic 12 Pro – and it’s the fastest Android I’ve ever seen",
-      "url": "https://www.zdnet.com/tech/the-redmagic-12-pro-is-an-elite-phone-with-one-glaring-issue/",
-      "summary": "If it’s possible to release a flagship phone while at the same time making it appear more like a midrange phone, Red Magic has found a way.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-11-03T12:00:00+00:00"
-    },
-    {
-      "id": "704165ca0087df2fb745772d8905b9298b38bb23fa2c724f36c156ce4adfdd72",
-      "title": "Developers are downgrading their AI on purpose — and it’s working",
-      "url": "https://thenewstack.io/claude-code-developer-refusals/",
-      "summary": "Anthropic has confirmed that it added new restrictions to Claude Code to prevent users from recreating existing video games. But The post Developers are downgrading their AI on purpose — and it&#8217;s working appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "continuity",
-      "date": "2026-11-02T21:03:31+00:00"
-    },
-    {
-      "id": "09cd8da886b2e7109e81e46dcf9994d92cfe6e7476cb723c4b23deccceab605e",
-      "title": "Samsung’s Privacy Display may be coming to more Galaxy phones – what we know",
-      "url": "https://www.zdnet.com/tech/samsung-privacy-display-galaxy-s27-pro-ultra/",
-      "summary": "Privacy Display on the Galaxy S26 Ultra was a big hit in our hands-on. Now, we may see it roll out to more Galaxy phones.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-11-02T16:52:54+00:00"
     }
   ]
 }

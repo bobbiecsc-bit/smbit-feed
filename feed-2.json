@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-09T20:33:05.919348+00:00",
+  "updated": "2026-12-10T22:21:28.894171+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "673e37a1cc4f5542c602c27892d0656ccd1f03dda8184a16713d4c44284fa2bb",
+      "title": "I tried Sonos’ latest app features – these 2 small upgrades fix big annoyances",
+      "url": "https://www.zdnet.com/home-and-office/sonos-app-update-hands-on-11-3-2026/",
+      "summary": "New Sonos software and firmware updates are rolling out. Here’s what you can expect.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-11-03T17:26:01+00:00"
+    },
+    {
+      "id": "9c9dbbf444fd49382a47d7bce685571d29aaee12e369a549481dfc5bd8d1c449",
+      "title": "I tested the RedMagic 12 Pro – and it’s the fastest Android I’ve ever seen",
+      "url": "https://www.zdnet.com/tech/the-redmagic-12-pro-is-an-elite-phone-with-one-glaring-issue/",
+      "summary": "If it’s possible to release a flagship phone while at the same time making it appear more like a midrange phone, Red Magic has found a way.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-11-03T12:00:00+00:00"
+    },
+    {
+      "id": "704165ca0087df2fb745772d8905b9298b38bb23fa2c724f36c156ce4adfdd72",
+      "title": "Developers are downgrading their AI on purpose — and it’s working",
+      "url": "https://thenewstack.io/claude-code-developer-refusals/",
+      "summary": "Anthropic has confirmed that it added new restrictions to Claude Code to prevent users from recreating existing video games. But The post Developers are downgrading their AI on purpose — and it&#8217;s working appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "continuity",
+      "date": "2026-11-02T21:03:31+00:00"
+    },
+    {
+      "id": "09cd8da886b2e7109e81e46dcf9994d92cfe6e7476cb723c4b23deccceab605e",
+      "title": "Samsung’s Privacy Display may be coming to more Galaxy phones – what we know",
+      "url": "https://www.zdnet.com/tech/samsung-privacy-display-galaxy-s27-pro-ultra/",
+      "summary": "Privacy Display on the Galaxy S26 Ultra was a big hit in our hands-on. Now, we may see it roll out to more Galaxy phones.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-11-02T16:52:54+00:00"
+    },
     {
       "id": "b55f6603f123c3fb47fe94dc8a87e3f0dc8d96e6c4a981fa5498ed9f964beb38",
       "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
@@ -418,42 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-09-29T15:00:00+00:00"
-    },
-    {
-      "id": "ff8f379d71ef16313797de68426e3376232d7135d3c396a076ba20d3db8d1fea",
-      "title": "2026 AI Guide for Tax Professionals",
-      "url": "https://www.accountingtoday.com/2026-ai-guide-for-tax-professionals",
-      "summary": "See how your corporate tax department can implement AI responsibly and effectively with new guidance from Bloomberg Tax.",
-      "source": "Accounting Today Tech",
-      "category": "continuity",
-      "date": "2026-09-29T14:47:42+00:00"
-    },
-    {
-      "id": "71f11047238cd93964cf002a8d0b110dad6443f06b393c393a9572c26c4052e1",
-      "title": "Ember-1 vs. Kimi K3: Nearly identical results at 3.4 times the speed",
-      "url": "https://thenewstack.io/ember1-kimik3-speed-comparison/",
-      "summary": "Fireworks Research launched Ember-1 on September 23 as a research preview. Built on Moonshot’s open-weight model, Kimi K3, it claims The post Ember-1 vs. Kimi K3: Nearly identical results at 3.4 times the speed appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-09-29T12:00:00+00:00"
-    },
-    {
-      "id": "4c8e8fcd9ee64aa887d655d7f527683f13ba879979128dfa7bb15354afc570ad",
-      "title": "Think you need a better reranker? Check your retrieval first.",
-      "url": "https://thenewstack.io/search-retrieval-reranking-funnel/",
-      "summary": "You built a search system using the latest, greatest models, and maybe you were thrilled with the outcome. But what The post Think you need a better reranker? Check your retrieval first. appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "finance",
-      "date": "2026-09-28T17:01:45+00:00"
-    },
-    {
-      "id": "395f60ebe8bc5cfd3c2d65fdbc31c69041b02765049cfdf619f078629503e5fb",
-      "title": "Bose’s new wired earbuds aim for the same great sound and ANC – no charging needed",
-      "url": "https://www.zdnet.com/tech/bose-new-hybrid-wired-earbuds-anc/",
-      "summary": "The new wired USB-C earbuds mix old-school elements with modern audio features.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-09-28T16:15:17+00:00"
     }
   ]
 }
