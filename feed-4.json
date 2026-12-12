@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-11T23:13:09.383327+00:00",
+  "updated": "2026-12-12T21:56:47.932663+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "9f4ed443bfc09d4f50f12fc338a9555c60768389aa9bab0a59cd9428965cd50d",
+      "title": "Plaud's first AI earbuds have arrived - what they can do",
+      "url": "https://www.zdnet.com/article/plaud-releases-new-ai-earbuds-heres-what-they-can-do/",
+      "summary": "Can these new wearables deliver on the long-anticipated promises of AI earbuds?",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-08-27T13:00:42+00:00"
+    },
     {
       "id": "1da7ab2f27c4403c40508985e0f249e97842f62f3a073f6e1812ec0b99dee84b",
       "title": "Anthropic’s new Files API vs. pasting: It will save you time, but it won’t save you money.",
@@ -445,15 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-13T20:46:00+00:00"
-    },
-    {
-      "id": "6d9340c960e7a2978fdcce577d23bd084e23b5a8300d33f579d8632a07432e1e",
-      "title": "Rubrik’s lessons from one month with Mythos Preview",
-      "url": "https://thenewstack.io/rubrik-mythos-learnings/",
-      "summary": "After it joined Project Glasswing and gained access to experiment with Mythos Preview, security and AI company Rubrik learned it The post Rubrik’s lessons from one month with Mythos Preview appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "cloud_saas",
-      "date": "2026-08-13T17:37:33+00:00"
     }
   ]
 }

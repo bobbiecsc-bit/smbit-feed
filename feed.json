@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-11T23:13:09.383327+00:00",
+  "updated": "2026-12-12T21:56:47.932663+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "44ad992b58f039f57878504de3416bb8c775cde5a39cbe8a3b915a3b137350e9",
+      "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+      "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI&#8217;s pressure on cloud infrastructure appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-12T17:00:00+00:00"
+    },
     {
       "id": "5c06e483e7ecba01a4e14f238c80d761725672e211fa02509c65fa70ee7be9f4",
       "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
@@ -445,15 +454,6 @@
       "source": "Accounting Today Tech",
       "category": "policy",
       "date": "2026-11-05T14:00:00+00:00"
-    },
-    {
-      "id": "971afa3f9d027f3fa1398148803ab2eb7cda461b9fff7acd2930bf552957760f",
-      "title": "KSM grows managed tech services",
-      "url": "https://www.accountingtoday.com/news/ksm-grows-managed-tech-services",
-      "summary": "Top 100 Firm Katz, Sapper &amp; Miller merged in managed services provider Blackink IT.",
-      "source": "Accounting Today Tech",
-      "category": "product_review",
-      "date": "2026-11-03T19:26:54+00:00"
     }
   ]
 }

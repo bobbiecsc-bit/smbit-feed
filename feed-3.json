@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-11T23:13:09.383327+00:00",
+  "updated": "2026-12-12T21:56:47.932663+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "98c8b8d038b12694bd7eb106b5f41c2b0ebc33327966ddd9f01572d7b1adfa06",
+      "title": "Claude Opus 5.5 vs. Fable 5.1: One overthinks, the other cuts corners",
+      "url": "https://thenewstack.io/claude-opus-5-5-vs-fable-5-1/",
+      "summary": "Anthropic released Claude Opus 5.5 on September 22, saying it performs at the level of Claude Fable 5.1 on most The post Claude Opus 5.5 vs. Fable 5.1: One overthinks, the other cuts corners appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-09-29T15:00:00+00:00"
+    },
     {
       "id": "ff8f379d71ef16313797de68426e3376232d7135d3c396a076ba20d3db8d1fea",
       "title": "2026 AI Guide for Tax Professionals",
@@ -445,15 +454,6 @@
       "source": "Ars Technica",
       "category": "continuity",
       "date": "2026-08-27T14:00:13+00:00"
-    },
-    {
-      "id": "9f4ed443bfc09d4f50f12fc338a9555c60768389aa9bab0a59cd9428965cd50d",
-      "title": "Plaud's first AI earbuds have arrived - what they can do",
-      "url": "https://www.zdnet.com/article/plaud-releases-new-ai-earbuds-heres-what-they-can-do/",
-      "summary": "Can these new wearables deliver on the long-anticipated promises of AI earbuds?",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-27T13:00:42+00:00"
     }
   ]
 }

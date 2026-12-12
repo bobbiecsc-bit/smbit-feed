@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-11T23:13:09.383327+00:00",
+  "updated": "2026-12-12T21:56:47.932663+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "44ad992b58f039f57878504de3416bb8c775cde5a39cbe8a3b915a3b137350e9",
+      "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+      "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI&#8217;s pressure on cloud infrastructure appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-12T17:00:00+00:00"
+    },
     {
       "id": "5c06e483e7ecba01a4e14f238c80d761725672e211fa02509c65fa70ee7be9f4",
       "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-07-29T18:25:00+00:00"
-    },
-    {
-      "id": "aadcdf5d57230b6d4e376ff135a20160239915845e176e10de67e927b6c731aa",
-      "title": "Opus 5 vs. Fable 5: What does half the price buy?",
-      "url": "https://thenewstack.io/opus-5-vs-fable-5/",
-      "summary": "Anthropic released Claude Opus 5 last week, with this pitch: It comes “close to the frontier intelligence of Claude Fable The post Opus 5 vs. Fable 5: What does half the price buy? appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-07-29T18:24:08+00:00"
     }
   ]
 }
