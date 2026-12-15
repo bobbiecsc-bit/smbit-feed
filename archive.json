@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-13T21:16:53.170431+00:00",
+  "updated": "2026-12-15T01:19:49.135231+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "de2cfb78be6ca3ff4429d63a04881bfa812a72a19a99274ba48783d51d71146f",
+      "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost",
+      "url": "https://thenewstack.io/muse-ember-claude-haiku/",
+      "summary": "Meta’s Muse Ember 1.1 isn’t smarter than Claude Haiku 5.5, but it’s more patient. Since Meta doesn’t charge extra for The post Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-14T20:14:14+00:00"
+    },
+    {
+      "id": "d6d2449f9fc06508d1eca9f26a5a638b336cf1ee1413b537925253e9aa025bcb",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+      "source": "AWS News Blog",
+      "category": "finance",
+      "date": "2026-12-14T16:30:02+00:00"
+    },
+    {
+      "id": "34479e31f66d63a8b68a1c9a7596cd9bc1019a05bc0be6ba6339ee9f1eaf5138",
+      "title": "Ledger flaw could let attackers spend your bitcoin remotely",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+      "summary": "Ledger says some bitcoin owners need to move their funds, even if they’ve already updated the app. Here’s who’s affected.",
+      "source": "Malwarebytes Labs",
+      "category": "finance",
+      "date": "2026-12-14T12:28:52+00:00"
+    },
     {
       "id": "44ad992b58f039f57878504de3416bb8c775cde5a39cbe8a3b915a3b137350e9",
       "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
@@ -2224,33 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-07-30T20:08:00+00:00"
-    },
-    {
-      "id": "1bf340c7d91614a098a5ff8975efb6732d25e26be134c6e93183d60e64247666",
-      "title": "I compared these popular sleep earbuds to my Oura Ring 5 - the results surprised me",
-      "url": "https://www.zdnet.com/article/ozlo-sleepbuds-2-review/",
-      "summary": "The Ozlo Sleepbuds 2 improve on what made me fall in love with the first generation, but they're not perfect.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-30T17:10:00+00:00"
-    },
-    {
-      "id": "83aa5e9d375275b1cce6033910501e1cd43bb73ad97c2043ea5b33f9398db4f7",
-      "title": "Google Earth added Nano Banana, and I immediately reimagined Philly with zombies and evil clowns",
-      "url": "https://www.zdnet.com/article/google-earth-added-nano-banana-and-i-immediately-reimagined-philly-with-zombies-and-evil-clowns/",
-      "summary": "Can Google Earth's new AI accurately redesign homes, recreate history, and imagine the future? I tested Nano Banana across several locations, and the results ranged from useful to gloriously absurd.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-30T12:30:00+00:00"
-    },
-    {
-      "id": "1f602a66cde8af3b25be5ced5df79847ed9729001fecb7b126663202432b601c",
-      "title": "Google Home vs. Sonos Era 100: I used both smart speakers, here's what I recommend",
-      "url": "https://www.zdnet.com/article/google-home-speaker-vs-sonos-era-100-smart-speaker-comparison-2026/",
-      "summary": "With the new Google Home Speaker hitting store shelves, you may wonder if the Sonos Era 100 is still the best choice.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-07-29T18:25:00+00:00"
     }
   ]
 }
