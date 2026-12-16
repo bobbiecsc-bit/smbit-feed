@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-16T16:59:45.252858+00:00",
+  "updated": "2026-12-16T23:56:07.393061+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "4787e9a8e3a03e314ec57e23bdb617169ea762f2f824c25693c18913df24035e",
+      "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+      "url": "https://thenewstack.io/developer-advice-ai-agents/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post 11 tech leaders share their best advice for developers in the age of AI agents appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-16T17:00:00+00:00"
+    },
     {
       "id": "9c88c4d9f8dde5e08e0a5c8660e4d65089b169ee0938cf5903f54367ab1193ba",
       "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-01T09:15:50+00:00"
-    },
-    {
-      "id": "6282a0a055b0a3944bf9687c628971d324773d6d5dc4f21de5a824c501d3d2d5",
-      "title": "Alienware 15 vs. LOQ Essential 15: I compared both budget gaming laptops - it was close",
-      "url": "https://www.zdnet.com/article/alienware-15-vs-loq-essential-15/",
-      "summary": "These affordable gaming laptops were neck and neck in my testing, but one pulled ahead for me.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-01T08:30:43+00:00"
     }
   ]
 }
