@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-16T02:10:21.827298+00:00",
+  "updated": "2026-12-16T16:59:45.252858+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "9c88c4d9f8dde5e08e0a5c8660e4d65089b169ee0938cf5903f54367ab1193ba",
+      "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+      "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+      "summary": "GPT-6.3 Astra came out on December 11 as the follow-up to GPT-6.2 Astra, OpenAI’s previous flagship model for coding work. The post GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-16T15:00:00+00:00"
+    },
     {
       "id": "41a0d81e8ac9544036d9b53f5eb179de075a5db619eb48032721470562a7fe07",
       "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
@@ -445,15 +454,6 @@
       "source": "Accounting Today Tech",
       "category": "policy",
       "date": "2026-11-11T16:46:05+00:00"
-    },
-    {
-      "id": "a8e93029c3a9492571c2ec156af9e61187dd21c101eadb92c79c66f33986be45",
-      "title": "AI governance is the new compliance: Are MSPs ready?",
-      "url": "https://smartermsp.com/ai-governance-is-the-new-compliance-are-msps-ready/",
-      "summary": "MSPs have long had to navigate difficult conversations with clients, whether around regulatory requirements or sensitive cybersecurity matters. They hold the hands of corporate clients and help guide them across the busy and perilous thoroughfares of cybersecurity. One such thoroughfare [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "continuity",
-      "date": "2026-11-10T20:45:40+00:00"
     }
   ]
 }
