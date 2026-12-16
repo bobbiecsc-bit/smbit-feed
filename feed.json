@@ -1,10 +1,37 @@
 {
-  "updated": "2026-12-15T01:19:49.135231+00:00",
+  "updated": "2026-12-16T02:10:21.827298+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "41a0d81e8ac9544036d9b53f5eb179de075a5db619eb48032721470562a7fe07",
+      "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+      "url": "https://thenewstack.io/factory-workstreams-coding-agents/",
+      "summary": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory&#8217;s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "id": "fa74454d249dce47db1b7948b052e2c0897986d498dd8cfaaffc0530eb8fa652",
+      "title": "Year in review: How AI changed cybersecurity in 2026",
+      "url": "https://smartermsp.com/year-in-review-how-ai-changed-cybersecurity-in-2026/",
+      "summary": "It&#8217;s time for our annual look back at the year just past, or almost past. There were cyberattacks, breaches, new tools for criminals and new defenses for the good guys. CISA warnings and international intrigue remained constant. Through it all, [&#8230;]",
+      "source": "Smarter MSP",
+      "category": "product_review",
+      "date": "2026-12-15T16:57:48+00:00"
+    },
+    {
+      "id": "a6e154f631b858f01edf54d307b5248ec7edbbd8861e590ad46c1077aef7138a",
+      "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+      "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/",
+      "summary": "How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running The post &#8220;The age of outcome engineering&#8221;: Cognition gives Devin Bots KPIs and budgets appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "finance",
+      "date": "2026-12-15T16:13:54+00:00"
+    },
     {
       "id": "de2cfb78be6ca3ff4429d63a04881bfa812a72a19a99274ba48783d51d71146f",
       "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost",
@@ -427,33 +454,6 @@
       "source": "Smarter MSP",
       "category": "continuity",
       "date": "2026-11-10T20:45:40+00:00"
-    },
-    {
-      "id": "2a567f0bc42693ead7618457a0ac92dffdd504300cc5f74b6dbbb3bc4c62f426",
-      "title": "Your FitBit Versa and Sense smartwatches will lose some features this month – what to know",
-      "url": "https://www.zdnet.com/tech/fitbit-versa-sense-smartwatches-third-party-apps/",
-      "summary": "Time’s running out for some Versa and Sense models. After Nov. 28, you can no longer install or update third-party apps or clockfaces on these Google smartwatches.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-11-10T15:55:35+00:00"
-    },
-    {
-      "id": "e31430c58303049eb99be2b412938239913112bfe4aae38f8437d2ac6165c533",
-      "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/",
-      "summary": "Most of the cost of adopting something new isn’t the new thing, it’s the move. Moving a Hive table to Apache Iceberg has typically meant weeks of engineering work. Last week, Amazon S3 Tables turned that into three steps: start, sync as often as you need, complete. The source stays writable except f",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-11-09T17:55:26+00:00"
-    },
-    {
-      "id": "820855fa84a0515be999396772865b1e89e0bb48e6f7714ed5e9c30132552454",
-      "title": "13.3 million people’s medical data exposed; companies pay $300,000",
-      "url": "https://www.malwarebytes.com/blog/news/2026/11/13-3-million-peoples-medical-data-exposed-companies-pay-300000",
-      "summary": "The New York AG reached a settlement with Perry Johnson & Associates and four related companies over a 2023 breach.",
-      "source": "Malwarebytes Labs",
-      "category": "cloud_saas",
-      "date": "2026-11-09T13:13:02+00:00"
     }
   ]
 }
