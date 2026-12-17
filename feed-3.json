@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-17T12:48:18.751171+00:00",
+  "updated": "2026-12-17T21:57:20.998881+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "3b4d79a0f93351dd63c3329c153cecf688ac1c74fa57c181819e8997bf6e07c5",
+      "title": "Advise clients on AI and SaaS spend: 2026 benchmarks from 70,000+ businesses",
+      "url": "https://www.accountingtoday.com/report/advise-clients-on-ai-and-saas-spend-2026-benchmarks-from-70-000-businesses",
+      "summary": "Firm leaders and advisors: see how AI and SaaS spend is shifting so you can guide clients with real data.",
+      "source": "Accounting Today Tech",
+      "category": "cloud_saas",
+      "date": "2026-10-07T16:19:40+00:00"
+    },
     {
       "id": "5d812f7db32162ab1f142f2f46440d640dc7e0309ed64a77a6762dd284b192b3",
       "title": "GPT-6.1 Sol vs. GPT-6 Astra: Same accuracy at 18% of the cost",
@@ -445,15 +454,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-31T16:07:37+00:00"
-    },
-    {
-      "id": "e15fd9ca169adbb0108a295178f5d77c790d93f84cbd6bac377d936a1ef3ea88",
-      "title": "I compared the cameras on the Galaxy Z Fold 8 and Pixel 11 Pro Fold - and one pulled ahead",
-      "url": "https://www.zdnet.com/article/samsung-galaxy-z-fold-8-camera-vs-pixel-11-pro-fold-camera/",
-      "summary": "I put the two phones' cameras to the test on a recent trip to Germany. It was close, but one phone edged out the other.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-31T15:50:00+00:00"
     }
   ]
 }

@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-17T12:48:18.751171+00:00",
+  "updated": "2026-12-17T21:57:20.998881+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "7cf859be97e17fe39fd16046105edd61e15faf4736963e0bc0c1db072a8f2c37",
+      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+      "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-17T13:57:54+00:00"
+    },
     {
       "id": "4787e9a8e3a03e314ec57e23bdb617169ea762f2f824c25693c18913df24035e",
       "title": "11 tech leaders share their best advice for developers in the age of AI agents",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-02T09:15:52+00:00"
-    },
-    {
-      "id": "90cddb101a54a6926822385bcb903a8e2acb95d2511d7e842309dfe7fd8656e5",
-      "title": "Samsung Galaxy Z Fold 8 Ultra vs. Galaxy Z Fold 6: One is better in every way that matters",
-      "url": "https://www.zdnet.com/article/samsung-galaxy-z-fold-8-ultra-vs-samsung-galaxy-z-fold-6/",
-      "summary": "Should you update to the Galaxy Fold 8 Ultra if you have a Z Fold 6? I'm familiar with both phones, here's my take.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-01T09:15:50+00:00"
     }
   ]
 }

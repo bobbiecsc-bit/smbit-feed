@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-17T12:48:18.751171+00:00",
+  "updated": "2026-12-17T21:57:20.998881+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "3a7e02ae3a3f3babc7808027098a481ed9b12c600ed59fe5925fed11784f5b37",
+      "title": "This tiny box gives your older tech smart home superpowers – and it’s only $69",
+      "url": "https://www.zdnet.com/home-and-office/home-assistant-connect-aux-2-hardware-older-tech-smart/",
+      "summary": "Home Assistant gets new equipment to battle planned obsolescence and abandoned cloud services.",
+      "source": "ZDNet Business",
+      "category": "continuity",
+      "date": "2026-11-11T20:30:00+00:00"
+    },
     {
       "id": "c81531783ff382ecadedafda08ffd756167c19fa835c6b226fe86b23c644864a",
       "title": "AICPA proposal aims for SOC 2 reports people actually read",
@@ -445,15 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-10-08T12:00:00+00:00"
-    },
-    {
-      "id": "3b4d79a0f93351dd63c3329c153cecf688ac1c74fa57c181819e8997bf6e07c5",
-      "title": "Advise clients on AI and SaaS spend: 2026 benchmarks from 70,000+ businesses",
-      "url": "https://www.accountingtoday.com/report/advise-clients-on-ai-and-saas-spend-2026-benchmarks-from-70-000-businesses",
-      "summary": "Firm leaders and advisors: see how AI and SaaS spend is shifting so you can guide clients with real data.",
-      "source": "Accounting Today Tech",
-      "category": "cloud_saas",
-      "date": "2026-10-07T16:19:40+00:00"
     }
   ]
 }

@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-17T12:48:18.751171+00:00",
+  "updated": "2026-12-17T21:57:20.998881+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "7cf859be97e17fe39fd16046105edd61e15faf4736963e0bc0c1db072a8f2c37",
+      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+      "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-17T13:57:54+00:00"
+    },
     {
       "id": "4787e9a8e3a03e314ec57e23bdb617169ea762f2f824c25693c18913df24035e",
       "title": "11 tech leaders share their best advice for developers in the age of AI agents",
@@ -445,15 +454,6 @@
       "source": "Malwarebytes Labs",
       "category": "cloud_saas",
       "date": "2026-11-13T08:35:18+00:00"
-    },
-    {
-      "id": "3a7e02ae3a3f3babc7808027098a481ed9b12c600ed59fe5925fed11784f5b37",
-      "title": "This tiny box gives your older tech smart home superpowers – and it’s only $69",
-      "url": "https://www.zdnet.com/home-and-office/home-assistant-connect-aux-2-hardware-older-tech-smart/",
-      "summary": "Home Assistant gets new equipment to battle planned obsolescence and abandoned cloud services.",
-      "source": "ZDNet Business",
-      "category": "continuity",
-      "date": "2026-11-11T20:30:00+00:00"
     }
   ]
 }
