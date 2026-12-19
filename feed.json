@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-18T21:49:30.997852+00:00",
+  "updated": "2026-12-19T11:49:51.126118+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "source": "Ars Technica",
+      "category": "cloud_saas",
+      "date": "2026-12-18T22:55:08+00:00"
+    },
     {
       "id": "a10b762475b72962ba9766987f037396c38af698c530da37d89c24cf54719c59",
       "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
@@ -445,15 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-11-15T15:00:00+00:00"
-    },
-    {
-      "id": "d1e442c2dae031ea5ca2ff836880b50b2b72d5e1a9a3a3d9c9fd2d5a9c410b1c",
-      "title": "Claude Fable 5.2 vs. Fable 5.1: Fewer refusals, with small savings on the login fix",
-      "url": "https://thenewstack.io/claude-fable-5-2-vs-fable-5-1/",
-      "summary": "Anthropic’s Claude Fable 5.2 promises fewer refusals and lower token prices, but those changes played out very differently in our The post Claude Fable 5.2 vs. Fable 5.1: Fewer refusals, with small savings on the login fix appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-11-14T17:00:00+00:00"
     }
   ]
 }

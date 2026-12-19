@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-18T21:49:30.997852+00:00",
+  "updated": "2026-12-19T11:49:51.126118+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "2b548a20e5654e81116605841fefc9824d97fe7e13ee4cd2faa6e2f0e1a02c4b",
+      "title": "‘So perfect, they are literally identical’ – Your AI-polished resumes are recruiters’ new top stressor",
+      "url": "https://www.zdnet.com/education/employ-report-ai-hr-hiring/",
+      "summary": "Exclusive: A new Employ report shows how AI is both helping and hurting the hiring industry.",
+      "source": "ZDNet Business",
+      "category": "cloud_saas",
+      "date": "2026-10-13T13:00:00+00:00"
+    },
     {
       "id": "37bcad0fc0d2acd593710c88f4b031db0ce0c5d0cbe33074e53f6cf0b0572404",
       "title": "Dutch tax authorities cancel Microsoft 365 cloud rollout – and turn toward open source",
@@ -445,15 +454,6 @@
       "source": "The New Stack",
       "category": "cloud_saas",
       "date": "2026-09-01T15:00:00+00:00"
-    },
-    {
-      "id": "658388d808e06b0c314ba9bcd6691c90d3ea07272d2abcfd96ecc2181310b305",
-      "title": "Amazon EC2 R9g and R9gd instances powered by AWS Graviton5 processors are now generally available",
-      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-r9g-and-r9gd-instances-powered-by-aws-graviton5-processors-are-now-generally-available/",
-      "summary": "Amazon EC2 R9g and R9gd instances powered by AWS Graviton5 are now generally available, delivering up to 25% better compute performance than R8g, ideal for databases, in-memory caches, and real-time analytics.",
-      "source": "AWS News Blog",
-      "category": "cloud_saas",
-      "date": "2026-08-31T19:53:34+00:00"
     }
   ]
 }

@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-18T21:49:30.997852+00:00",
+  "updated": "2026-12-19T11:49:51.126118+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "source": "Ars Technica",
+      "category": "cloud_saas",
+      "date": "2026-12-18T22:55:08+00:00"
+    },
     {
       "id": "a10b762475b72962ba9766987f037396c38af698c530da37d89c24cf54719c59",
       "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-03T18:50:00+00:00"
-    },
-    {
-      "id": "0121b1a18b1db8f8eb3c8c57b9ef3dafce0f156a5b605c43a4de923dbcef90b5",
-      "title": "AWS Weekly Roundup: Price reduction of GPT models in Bedrock, CloudWatch managed collectors for Prometheus metrics, and more (August 3, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-price-reduction-of-gpt-models-in-bedrock-cloudwatch-managed-collectors-for-prometheus-metrics-and-more-august-3-2026/",
-      "summary": "Last week I had the joy of participating in Amazon’s “Bring Your Kids to Work Day” with my 7 year old son. We commuted together into the New York City office, his first real rush hour train ride, and spent the day exploring how Amazon uses AI, machine learning, and robotics to deliver packages to […",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-08-03T16:12:30+00:00"
     }
   ]
 }
