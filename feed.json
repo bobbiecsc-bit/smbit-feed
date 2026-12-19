@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-19T11:49:51.126118+00:00",
+  "updated": "2026-12-19T21:07:52.636073+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "9362135b87d56268726931519f11fad6cc1aa99bbdd0170e0316f5679c0ec61f",
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "continuity",
+      "date": "2026-12-19T15:30:00+00:00"
+    },
     {
       "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -445,15 +454,6 @@
       "source": "AWS News Blog",
       "category": "product_review",
       "date": "2026-11-16T17:55:46+00:00"
-    },
-    {
-      "id": "136432e2cf8ba2f66d36e4f910e66e257aa86e02f198f92cab49d97ac6e20368",
-      "title": "Claude Fable 5.2 vs. Opus 5.5: Same scores at almost 4x the cost",
-      "url": "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/",
-      "summary": "Anthropic released Claude Fable 5.2 on November 9 and said it beats Claude Opus 5.5 in almost every capability the The post Claude Fable 5.2 vs. Opus 5.5: Same scores at almost 4x the cost appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-11-15T15:00:00+00:00"
     }
   ]
 }

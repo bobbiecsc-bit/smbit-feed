@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-19T11:49:51.126118+00:00",
+  "updated": "2026-12-19T21:07:52.636073+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "9362135b87d56268726931519f11fad6cc1aa99bbdd0170e0316f5679c0ec61f",
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "continuity",
+      "date": "2026-12-19T15:30:00+00:00"
+    },
     {
       "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-04T10:00:45+00:00"
-    },
-    {
-      "id": "8aef6b2eada72074bf096d742fc404dce89bdac2a7e5c96f7fda8e2d07711772",
-      "title": "I tried buying a MacBook Air from Apple today - shipping was delayed by over a month",
-      "url": "https://www.zdnet.com/article/apple-macbook-air-limited-supply-price-hike/",
-      "summary": "Apple is starting to feel the global memory shortage, with MacBook Air shipments delayed by a month or more.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-03T18:50:00+00:00"
     }
   ]
 }
