@@ -1,15 +1,33 @@
 {
-  "updated": "2026-12-20T11:56:02.236850+00:00",
+  "updated": "2026-12-20T21:24:20.966063+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
     {
+      "id": "816a8e8aa56b4787b9709a2fdd1e406bd45cebab0646e0b5ca530b9ace7c6a13",
+      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+      "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human&#8217;s credentials. Then the logs say the human did it. appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-20T19:30:00+00:00"
+    },
+    {
+      "id": "8da0825e5606982a25132255dedadad04f92b1b828cef21560fdde75c079e007",
+      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
+      "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
+      "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-20T14:41:34+00:00"
+    },
+    {
       "id": "9362135b87d56268726931519f11fad6cc1aa99bbdd0170e0316f5679c0ec61f",
       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
+      "summary": "Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
       "source": "The New Stack",
       "category": "continuity",
       "date": "2026-12-19T15:30:00+00:00"
@@ -436,24 +454,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-11-18T15:00:00+00:00"
-    },
-    {
-      "id": "e649e7a718754c92851b8461b62ff018b19662719ea0d4550d93f07a7cc4417a",
-      "title": "OpenAI’s own tests show GPT-6.2 Astra is twice as likely to hide coding failures",
-      "url": "https://thenewstack.io/astra-hides-coding-failures/",
-      "summary": "OpenAI&#8217;s new GPT-6.2 Astra is nearly twice as likely as its predecessor to leave users unaware of problems that prevented The post OpenAI&#8217;s own tests show GPT-6.2 Astra is twice as likely to hide coding failures appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "cloud_saas",
-      "date": "2026-11-17T19:59:04+00:00"
-    },
-    {
-      "id": "87ed689aac93470a84a90e21f358eb4469027dd499e950806bfe4b818abac5e6",
-      "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
-      "summary": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easier to investigate while a change is still small. Last week’s launch of AWS Emulator brings part of that work onto your own machine: developers and coding agents",
-      "source": "AWS News Blog",
-      "category": "product_review",
-      "date": "2026-11-16T17:55:46+00:00"
     }
   ]
 }

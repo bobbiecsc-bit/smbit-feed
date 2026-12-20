@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-20T11:56:02.236850+00:00",
+  "updated": "2026-12-20T21:24:20.966063+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "816a8e8aa56b4787b9709a2fdd1e406bd45cebab0646e0b5ca530b9ace7c6a13",
+      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+      "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human&#8217;s credentials. Then the logs say the human did it. appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "cloud_saas",
+      "date": "2026-12-20T19:30:00+00:00"
+    },
+    {
+      "id": "8da0825e5606982a25132255dedadad04f92b1b828cef21560fdde75c079e007",
+      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
+      "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
+      "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-20T14:41:34+00:00"
+    },
     {
       "id": "9362135b87d56268726931519f11fad6cc1aa99bbdd0170e0316f5679c0ec61f",
       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
+      "summary": "Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially The post Anthropic built a programming language to verify AI-generated code — but there&#8217;s a catch appeared first on The New Stack.",
       "source": "The New Stack",
       "category": "continuity",
       "date": "2026-12-19T15:30:00+00:00"
@@ -2233,24 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-04T11:00:55+00:00"
-    },
-    {
-      "id": "31e3dedaa3dab55b5f760c8947029ac5101a35c5e83ddf79f1bb96464b58846d",
-      "title": "The best Garmin watches of 2026: Expert tested and reviewed",
-      "url": "https://www.zdnet.com/article/best-garmin-watch/",
-      "summary": "I tested the best Garmin watches to help you decide which smartwatch is the right option for you as we enter marathon season.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-04T10:01:07+00:00"
-    },
-    {
-      "id": "4575543ed7e6ae01dfa332bf3097cb118ac1904200c26ac7dc992324eea3a619",
-      "title": "The best Hisense TVs of 2026: Expert tested for streaming, gaming, and more",
-      "url": "https://www.zdnet.com/article/best-hisense-tv/",
-      "summary": "Hisense has quickly become one of the more trusted names in mid-range TVs, and has recently started to offer truly premium-grade screens for high-end home theaters with new technology like RGB Mini LED panels and AI integration.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-04T10:00:45+00:00"
     }
   ]
 }
