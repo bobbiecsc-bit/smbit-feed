@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-22T13:50:06.839236+00:00",
+  "updated": "2026-12-22T22:55:24.509422+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "f39acbf3b75fefe79e87ab7cf2827bddfb788764af09e5cc8dcde1a1143ea8b9",
+      "title": "I tried Google Home’s big December update – now Santa is a command away",
+      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+      "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-22T21:38:31+00:00"
+    },
+    {
+      "id": "48e0a35dd00c81da0ca1be118846126a601654cad5e3a59f59454fb00110f8be",
+      "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+      "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+      "summary": "Google&#8217;s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here&#8217;s what it caught appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-22T18:33:41+00:00"
+    },
     {
       "id": "816a8e8aa56b4787b9709a2fdd1e406bd45cebab0646e0b5ca530b9ace7c6a13",
       "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
@@ -2233,24 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-04T15:45:46+00:00"
-    },
-    {
-      "id": "b94e7c9f37a037356917ce584a847e7fae963e693064d13554dffafdb1044bd9",
-      "title": "Got an Intel Mac? 6 ways you can repurpose it after support ends",
-      "url": "https://www.zdnet.com/article/ways-to-repurpose-intel-mac-after-support-ends/",
-      "summary": "Tahoe is the last update for your Intel Mac, but you can still find creative uses for it when support ends.",
-      "source": "ZDNet Business",
-      "category": "continuity",
-      "date": "2026-08-04T14:16:00+00:00"
-    },
-    {
-      "id": "fb8fc5634712cd74f1a40d5274704ee40efbb804f3f957651cc00e548f470cf7",
-      "title": "The best anti-AI smartphones in 2026: Expert tested and recommended",
-      "url": "https://www.zdnet.com/article/best-phones-without-ai-features/",
-      "summary": "Sick to death of unwanted AI features getting stuffed into your smartphone? We tested the best models from Apple, Samsung, and more that forego AI in favor of features you actually need.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-04T11:00:55+00:00"
     }
   ]
 }
