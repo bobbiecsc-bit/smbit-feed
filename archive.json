@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-23T13:31:59.923275+00:00",
+  "updated": "2026-12-23T22:46:44.803224+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "20a3bcf62533eac8c521ae2dd53f2f1a86b2a7abaf5616d88d1bd8905e2e7dfc",
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+      "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it&#8217;s substantially better, so we tested it appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-23T17:00:00+00:00"
+    },
     {
       "id": "f39acbf3b75fefe79e87ab7cf2827bddfb788764af09e5cc8dcde1a1143ea8b9",
       "title": "I tried Google Home’s big December update – now Gemini gets to the point",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-04T18:13:00+00:00"
-    },
-    {
-      "id": "fd13f411503ba38c158a5a787bb8698a130718ef578fc13c5fda59687ab36151",
-      "title": "Sennheiser Momentum 5 vs. Bowers & Wilkins Px7 S3: I tested both, and one wins nearly every metric",
-      "url": "https://www.zdnet.com/article/sennheiser-momentum-5-vs-bowers-wilkins-px7-s3/",
-      "summary": "The Momentum 5 and the Px7 S3 have similar spec sheets, but their real-life use cases set them apart.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-04T15:45:46+00:00"
     }
   ]
 }

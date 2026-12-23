@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-23T13:31:59.923275+00:00",
+  "updated": "2026-12-23T22:46:44.803224+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "20a3bcf62533eac8c521ae2dd53f2f1a86b2a7abaf5616d88d1bd8905e2e7dfc",
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+      "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it&#8217;s substantially better, so we tested it appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-23T17:00:00+00:00"
+    },
     {
       "id": "f39acbf3b75fefe79e87ab7cf2827bddfb788764af09e5cc8dcde1a1143ea8b9",
       "title": "I tried Google Home’s big December update – now Gemini gets to the point",
@@ -445,15 +454,6 @@
       "source": "Smarter MSP",
       "category": "cloud_saas",
       "date": "2026-11-19T14:19:11+00:00"
-    },
-    {
-      "id": "bbf35e2998c42d090c829254807b24cfa3c85b87477bdbb83ac6f3221299eba9",
-      "title": "Qwen4-Max vs. Claude Opus 5.5: The cheaper model costs you somewhere else.",
-      "url": "https://thenewstack.io/qwen4-max-vs-claude-opus-5-5/",
-      "summary": "Qwen4-Max, made available in preview to Token Plan subscribers on November 11 and generally released on November 16, is quite The post Qwen4-Max vs. Claude Opus 5.5: The cheaper model costs you somewhere else. appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "product_review",
-      "date": "2026-11-18T19:10:39+00:00"
     }
   ]
 }
