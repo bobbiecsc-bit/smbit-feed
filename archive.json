@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-29T14:52:10.864981+00:00",
+  "updated": "2026-12-29T23:24:00.657997+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "3838f8024df4ad7d0ccfc9ed92bba74a343cb41c8b86255db97503a3a490cf25",
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-vs-fable/",
+      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-29T16:30:00+00:00"
+    },
     {
       "id": "20a3bcf62533eac8c521ae2dd53f2f1a86b2a7abaf5616d88d1bd8905e2e7dfc",
       "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
@@ -2242,15 +2251,6 @@
       "source": "ZDNet Business",
       "category": "product_review",
       "date": "2026-08-05T10:00:49+00:00"
-    },
-    {
-      "id": "baa88793820637d56553895fe7f2885e39fd5de3f9ecc5f870eeb534a7da87f1",
-      "title": "Marshall Stanmore IV vs. Sonos Era 300: I tested both to find the ultimate home speaker",
-      "url": "https://www.zdnet.com/article/marshall-stanmore-4-vs-sonos-era-300/",
-      "summary": "Both Marshall and Sonos speakers play to their strengths, but the right one for you depends on more than their price tags.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-04T18:13:00+00:00"
     }
   ]
 }

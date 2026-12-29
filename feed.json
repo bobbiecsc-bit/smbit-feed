@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-29T14:52:10.864981+00:00",
+  "updated": "2026-12-29T23:24:00.657997+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "3838f8024df4ad7d0ccfc9ed92bba74a343cb41c8b86255db97503a3a490cf25",
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-vs-fable/",
+      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack.",
+      "source": "The New Stack",
+      "category": "product_review",
+      "date": "2026-12-29T16:30:00+00:00"
+    },
     {
       "id": "20a3bcf62533eac8c521ae2dd53f2f1a86b2a7abaf5616d88d1bd8905e2e7dfc",
       "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
@@ -445,15 +454,6 @@
       "source": "The New Stack",
       "category": "cloud_saas",
       "date": "2026-11-19T16:58:48+00:00"
-    },
-    {
-      "id": "94ad87c4140b30a2943c6e4eea5ee111dd11359811f1b925dd1300cd35c26cf9",
-      "title": "Cybersecurity Threat Advisory: Microsoft 365 outage phishing campaign",
-      "url": "https://smartermsp.com/cybersecurity-threat-advisory-microsoft-365-outage-phishing-campaign/",
-      "summary": "On November 14, 2026, Microsoft Threat Intelligence reported a high-volume phishing campaign exploiting the Microsoft 365 service disruption that began on November 12. Although Microsoft found no evidence that the Exchange Online and Microsoft 365 outage was caused by malicious [&#8230;]",
-      "source": "Smarter MSP",
-      "category": "cloud_saas",
-      "date": "2026-11-19T14:19:11+00:00"
     }
   ]
 }
