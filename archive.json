@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-30T13:59:37.218793+00:00",
+  "updated": "2026-12-30T23:28:54.867320+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "f5e6080aa1804411c3e75ad6259e136af9b1d8c29bfae3a1b187a32a993673e4",
+      "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+      "summary": "From innovative ear cushions to easily replaceable batteries, two pairs of headphones stood out from the dozens we tested this year.",
+      "source": "ZDNet Business",
+      "category": "product_review",
+      "date": "2026-12-30T15:29:43+00:00"
+    },
     {
       "id": "fd89869a05e00c38ce49c4eba08dadbd51a260929338407d80020e20a9809d42",
       "title": "5 hard lessons in cybersecurity from 2026",
@@ -388,15 +397,6 @@
       "source": "The New Stack",
       "category": "product_review",
       "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-      "id": "f5e6080aa1804411c3e75ad6259e136af9b1d8c29bfae3a1b187a32a993673e4",
-      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
-      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out. Here’s our top picks.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-11-26T11:00:00+00:00"
     },
     {
       "id": "7691b118c90610373bea67186d3203073b48c17ea35e750cc79c8d112b6ffaef",
