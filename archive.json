@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-29T23:24:00.657997+00:00",
+  "updated": "2026-12-30T13:59:37.218793+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "fd89869a05e00c38ce49c4eba08dadbd51a260929338407d80020e20a9809d42",
+      "title": "5 hard lessons in cybersecurity from 2026",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+      "summary": "Five lessons from a year that challenged our trust in technology and changed how cybercriminals operate.",
+      "source": "Malwarebytes Labs",
+      "category": "cloud_saas",
+      "date": "2026-12-30T13:11:00+00:00"
+    },
     {
       "id": "3838f8024df4ad7d0ccfc9ed92bba74a343cb41c8b86255db97503a3a490cf25",
       "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
@@ -2242,15 +2251,6 @@
       "source": "Accounting Today Tech",
       "category": "cloud_saas",
       "date": "2026-08-05T13:00:00+00:00"
-    },
-    {
-      "id": "50c5d6532f72854e67cdd87341cb72b62f67cdd733ba801f4bc5ae37db01c3c0",
-      "title": "The best 98-inch TVs of 2026: Expert tested",
-      "url": "https://www.zdnet.com/article/best-98-inch-tv/",
-      "summary": "Create the ultimate movie theater experience at home with 98-inch TVs from Hisense, Samsung, and more.",
-      "source": "ZDNet Business",
-      "category": "product_review",
-      "date": "2026-08-05T10:00:49+00:00"
     }
   ]
 }

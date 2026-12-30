@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-29T23:24:00.657997+00:00",
+  "updated": "2026-12-30T13:59:37.218793+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "fd89869a05e00c38ce49c4eba08dadbd51a260929338407d80020e20a9809d42",
+      "title": "5 hard lessons in cybersecurity from 2026",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+      "summary": "Five lessons from a year that challenged our trust in technology and changed how cybercriminals operate.",
+      "source": "Malwarebytes Labs",
+      "category": "cloud_saas",
+      "date": "2026-12-30T13:11:00+00:00"
+    },
     {
       "id": "3838f8024df4ad7d0ccfc9ed92bba74a343cb41c8b86255db97503a3a490cf25",
       "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
@@ -445,15 +454,6 @@
       "source": "ZDNet Business",
       "category": "cloud_saas",
       "date": "2026-11-19T17:12:31+00:00"
-    },
-    {
-      "id": "4a18968d1c40c52bebc76d39af98a079a599d45c1212cb11e5c43891602a51a5",
-      "title": "A “headless Slack”: Vercel’s new message board lets Claude Code and Codex agents work together",
-      "url": "https://thenewstack.io/vercel-board-agent-swarms/",
-      "summary": "For AI agents to work together effectively, they need a way to communicate and divvy up tasks &#8212; much as The post A “headless Slack”: Vercel’s new message board lets Claude Code and Codex agents work together appeared first on The New Stack.",
-      "source": "The New Stack",
-      "category": "cloud_saas",
-      "date": "2026-11-19T16:58:48+00:00"
     }
   ]
 }
